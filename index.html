@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    <script src="script.js/data.js" defer></script>
+    <script src="script.js/main.js" defer></script>
+</head>
+<body class="container">
+    <header>
+        <h1>Ankademin Quiz</h1>
+    </header>
+    <main>
+        <button class="dark-btn">Ändra läge</button>
+        <div class="type">
+            <h2 class="quiz-type">JavaScript Quiz</h2>
+            <p id="num-question"></p>
+        </div>
+        <div class="question-of-quiz">
+            <p class="question"></p>
+            <div class="options-container"></div>
+            <p class="not-checked"></p>
+            <p class="correct-answer"></p>
+        </div>
+        <div class="show-result">
+            <p class="total-correct-answers"></p>
+            <p class="result-messege"></p>
+        </div>
+        <div class="buttons">
+            <button id="next-question" class="btn">Nästa</button>
+            <button id="result" class="btn" style="display: none">Se resultat</button>
+            <button id="restart-btn" class="btn" style="display: none">Spela igen</button>
+        </div>   
+        
+
+    </main>   
+</body>
+</html>
