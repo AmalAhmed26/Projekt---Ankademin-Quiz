@@ -56,8 +56,7 @@ header {
         width : 90%;
         height : auto;
         padding: 2rem;
-        /* margin-left: 1rem; */
-       align-self: center;
+        align-self: center;
         border: 2px solid rgb(140, 194, 168);
         border-radius: 0.5rem;
         &:hover {
@@ -86,20 +85,19 @@ input {
 }
 
 #num-question {
-    /* margin: 5rem 3rem 0 5rem; */
     font-size: 1rem;
     font-weight: 600;
 }   
 
 .question {
-    font-size: 1rem;
+    font-size: 1.3rem;
     font-weight: 600;
     margin: 1rem;
 }
 
 .not-checked {
     padding-top: 1rem;
-    font-size: 1.2rem;
+    font-size: 1rem;
     font-weight: 300;
     color: darkred;
 }
@@ -109,7 +107,7 @@ input {
     height: auto;
     padding: 0.6rem;
     gap: 1rem;
-    font-size: 1.4rem;
+    font-size: 1rem;
     font-weight: 500;
     border-radius: 6px;
     background-color: rgb(200, 157, 70);
@@ -124,7 +122,6 @@ input {
     width: 15rem;
     height: 6rem;
     padding: 0.6rem;
-    /* margin-left: 10rem; */
 }  
    
 .buttons {
@@ -141,7 +138,7 @@ input {
     gap: 2rem;
 }
 .result-messege {
-    font-size: 2.5rem;
+    font-size: 2rem;
     font-weight: 600;
 }
 .total-correct-answers {
@@ -155,7 +152,6 @@ input {
     width: 9rem;
     height: auto;
     padding: 0.8rem;
-    font-size: 1.4rem;
     font-weight: 500;
     border-radius: 6px;
     background-color: rgb(200, 157, 70);
@@ -194,7 +190,7 @@ input {
         padding : 4rem 2rem;
     }
     h1 {
-        font-size: 3rem;
+        font-size: 2.5rem;
     }
     .type{
         display: flex;
@@ -202,9 +198,9 @@ input {
         justify-content: space-around;
     }
     .quiz-type {
-        font-size: 2.4rem;
-        margin-left: 8rem;
-        padding-left: 5rem;
+        font-size: 2rem;
+        margin-left: 6rem;
+        padding-left: 3rem;
     }
     .question-of-quiz {
        display: flex; 
@@ -216,19 +212,20 @@ input {
        gap: 3rem;
     }
     .question {
-        font-size: 2.2rem;
+        font-size: 1.8rem;
     }
     label{
         width: 100%;
-        font-size: 2rem;
+        font-size: 1.4rem;
     }
     #num-question {
-        margin-right: 10rem;
-        padding-right: 5rem;
-        font-size: 2rem;
+        margin-right: 9rem;
+        padding-right: 4rem;
+        padding-top: 1rem;
+        font-size: 1rem;
     }
     .btn {
-        font-size: 1.5rem;
+        font-size: 1.2rem;
         width: 20rem;
         height: 4rem;
 
@@ -238,18 +235,18 @@ input {
         margin: 0rem 3rem;
     }
     .not-checked {
-        font-size: 1.8rem;
+        font-size: 1.4rem;
     }
     .result-messege {
-        font-size: 4rem;
+        font-size: 3rem;
         font-weight: 700;
     }
     .total-correct-answers{
-        font-size: 4rem;
+        font-size: 3rem;
         font-weight: 700;
     }
     .correct-answer{
-        font-size: 2rem;
+        font-size: 1.4rem;
         font-weight: 400;
     }
 }

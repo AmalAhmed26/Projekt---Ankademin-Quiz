@@ -8,7 +8,8 @@ const notCheckedMsg = document.querySelector(".not-checked");
 const questionNum = document.querySelector("#num-question");
 const correctMsg = document.querySelector(".correct-answer");
 const optionsContainer = document.querySelector(".options-container")
-
+const secondTitle = document.querySelector(".quiz-type")
+const type = document.querySelector(".type")
 let currentQuestion = 0
 function setting(){
     questions[currentQuestion].answers.forEach((answer, index) => {
@@ -45,7 +46,6 @@ function mainFunction () {
     }
     
     notCheckedMsg.textContent = "";
-    // chosenInput.parentElement.style.backgroundColor = "rgb(140, 194, 168)"; 
     
     currentQuestion +=1
     inputs.forEach((input)=>{
@@ -56,7 +56,6 @@ function mainFunction () {
     
     setting()
     
- 
     questionNum.textContent = "Question " + (currentQuestion + 1) + "/ 10";
     questionText.textContent = questions[currentQuestion].text;
     
@@ -139,7 +138,6 @@ function result () {
         totalCorrectAnswers.style.color = "red"
     }
     restartBtn.style.display = "block";
-   
 }
 
 nextQuestionBtn.addEventListener("click", mainFunction)
@@ -148,6 +146,7 @@ resultBtn.addEventListener("click", () => {
     nextQuestionBtn.style.display = "none";
     resultBtn.style.display = "none";
     questionNum.style.display = "none";
+    secondTitle.style.display = "none";
     result()
 });
 
@@ -168,6 +167,7 @@ function restart(){
     quizQuestions.style.display = "block";
     nextQuestionBtn.style.display = "block";
     questionNum.style.display = "block";
+    secondTitle.style.display = "block";
     optionsContainer.innerHTML ="";
     currentQuestion = 0;
     questionNum.textContent = "Question " + (currentQuestion + 1) + "/ 10";
